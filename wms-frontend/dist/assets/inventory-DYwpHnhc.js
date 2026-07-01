@@ -1,0 +1,1 @@
+import{s as e}from"./request-DyBPPyNR.js";const o=t=>e({url:"/inventory/list",method:"get",params:t}),s=(t,n)=>e({url:`/inventory/${t}`,method:"put",data:n}),i=t=>e({url:`/inventory/${t}`,method:"delete"}),u=()=>e({url:"/inventory/statistics",method:"get"});export{o as a,i as d,u as g,s as u};

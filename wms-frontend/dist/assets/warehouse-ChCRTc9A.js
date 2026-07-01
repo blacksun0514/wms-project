@@ -1,0 +1,1 @@
+import{s as r}from"./request-DyBPPyNR.js";const s=e=>r({url:"/warehouse/list",method:"get",params:e}),o=e=>r({url:"/warehouse",method:"post",data:e}),u=e=>r({url:`/warehouse/${e}`,method:"delete"});export{o as c,u as d,s as g};
